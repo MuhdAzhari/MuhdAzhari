@@ -1,16 +1,16 @@
-## Hi there 👋
+# Muhammad Azhari Ahmad Kamil
 
-<!--
-**MuhdAzhari/MuhdAzhari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Architect | Lecturer | PhD Researcher  
 
-Here are some ideas to get you started:
+## About Me
+Software architect and lecturer with experience in system design,
+analytics-driven development, and academic research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+- Application & Solution Architecture
+- Laravel & Python Systems
+- Data Analytics & Reporting
+- Teaching & Research
+
+## Featured Work
+⬇️ See pinned repositories below
