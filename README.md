@@ -1,12 +1,12 @@
 # Muhammad Azhari Ahmad Kamil
 
-Software Architect | Lecturer | PhD Researcher  
+Software Architect | PhD Researcher  
 Laravel • Python • System Architecture • Analytics
 
 ---
 
 ## About Me
-I am a software architect and lecturer with over 10 years of professional experience in
+I am a software architect with over 10 years of professional experience in
 system development, solution architecture, and analytics-driven process improvement.
 I am currently pursuing a PhD focusing on behavioural analytics and role drift detection
 in Kanban-based software engineering teams.
